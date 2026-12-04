@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="دموی تعاملی فروشگاه آنلاین لینامون">
+<title>LINAMOON | Demo Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">بوتیک لینامون · خرید حضوری ساری | ارسال به سراسر ایران <span>نسخه نمایشی</span></div>
+<header class="wrap">
+  <a class="brand" href="#"><img src="assets/logo-badge.png" alt=""><span><b>LINAMOON</b><small>بوتیک پوشاک زنانه</small></span></a>
+  <label class="search">⌕ <input id="search" placeholder="جستجوی محصول، مثلاً شلوار جین"></label>
+  <button class="outline" id="favorites">♡ علاقه‌مندی‌ها <i id="favCount">0</i></button>
+  <button class="cart" id="cart">سبد خرید <i id="cartCount">0</i></button>
+</header>
+<nav class="wrap nav" id="nav">
+  <button class="active" data-cat="all">همه محصولات</button>
+  <button data-cat="tops">بالاتنه</button><button data-cat="pants">شلوار</button>
+  <button data-cat="jacket">کت و کاپشن</button><button data-cat="coat">پالتو</button>
+  <button data-cat="sale">حراج</button>
+</nav>
+<main>
+<section class="hero wrap">
+ <div class="hero-copy"><span class="eyebrow">LINAMOON BOUTIQUE</span><h1>استایل روزمره،<br>انتخاب خاص تو.</h1>
+ <p>مجموعه‌ای از پوشاک زنانه با تمرکز بر راحتی، کیفیت و تن‌خور زیبا.</p>
+ <a href="#products" class="cta">مشاهده محصولات <b>←</b></a>
+ <div class="hero-note">کالکشن منتخب · پاییز و زمستان</div></div>
+ <div class="hero-photo"><img src="assets/hero/jacket.jpg" alt="کالکشن لینامون"></div>
+</section>
+<section class="wrap features">
+ <div><b>✦</b><span>انتخاب‌های متنوع<small>برای استایل هر روز</small></span></div>
+ <div><b>◇</b><span>تجربه خرید ساده<small>جستجو و فیلتر محصولات</small></span></div>
+ <div><b>♡</b><span>علاقه‌مندی‌ها<small>ذخیره انتخاب‌ها در همین مرورگر</small></span></div>
+</section>
+<section class="wrap catalog" id="products">
+ <div class="section-head"><div><span class="eyebrow">CURATED FOR YOU</span><h2>محصولات منتخب</h2></div><span id="resultCount">۸ محصول</span></div>
+ <div class="chips"><button class="selected" data-filter="all">همه</button><button data-filter="tops">بالاتنه</button><button data-filter="pants">شلوار</button><button data-filter="jacket">کت</button><button data-filter="sale">تخفیف‌دار</button></div>
+ <div class="grid" id="grid"></div>
+</section>
+</main>
+<footer><div class="wrap foot"><div class="brand"><img src="assets/logo-badge.png"><span><b>LINAMOON</b><small>بوتیک پوشاک زنانه</small></span></div><p>این وب‌سایت یک دموی نمایشی از رابط کاربری پروژه است. سفارش‌ها، پرداخت و اطلاعات حساب کاربری واقعی نیستند.</p><span>© LINAMOON · DEMO</span></div></footer>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
